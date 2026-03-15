@@ -1,0 +1,24 @@
+# Test output
+results/
+output.xml
+log.html
+report.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Robot Framework
+.robot.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
