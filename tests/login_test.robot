@@ -1,5 +1,5 @@
 *** Settings ***
-Resource    ../resources/swag_bdd_keywords.robot
+Resource    ../resources/keywords/login_keywords.robot
 
 *** Test Cases ***
 Login With Valid Credentials
